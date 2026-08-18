@@ -1,9 +1,9 @@
-## <div align="center">  Awnhon 🩷 I'm MeoMeows
+## <div align="center">  Awnhon 🩷 I'm Meo Meo
 <p align="center">
   <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExaGI1MGQ2Mmczd3gweDN2dTU3aHF0MzV3M3A0am5udGpiMXhhZzd4NCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/SruFaLmWflW5EqM8W8/giphy.gif" />
 </p>
 
-<h3 align="left">Web Developer:</h3>
+<h3 align="left">Developer:</h3>
 
 - 🌱 I'm currently learning **Posts and Telecommunications Institute of Technology**
 
